@@ -1,0 +1,167 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    color: white;
+}
+
+.bg__img{
+    background-image: url(./coffe-img.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.contaner{
+    width: 1040px;
+    margin: 0 auto;
+}
+
+.nav__wrapper{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 42px;
+    text-align: center;
+}
+
+
+.nav__ul{
+    display: flex;
+    gap: 32px;
+    list-style-type: none;
+}
+
+.hero__info{
+    padding-top: 113px;
+    padding-bottom: 15px;
+    font-size: 48px;
+}
+
+.hero__title{
+    padding-bottom: 32px;
+    color: #7E7D7A;
+}
+
+.img{
+    margin-right: 42px;
+}
+
+.hero__btn{
+    background-color: #2F2105;
+    padding: 12px 32px;
+    border: none;
+    border-radius: 33px;
+    color: #FFFFFF;
+    margin-bottom: 93px;
+    cursor: pointer;
+}
+
+.sadwich{
+    padding-bottom: 5px;
+    padding-left: 35px;
+}
+
+.menu__img{
+    border-radius: 5px;
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu__image{
+    border-radius: 13px;
+    box-shadow: 1px 1px 1px 1px rgba(128, 128, 128, 0.183);
+    width: 307px;
+}
+
+.menu__title{
+    padding-left: 35px;
+}
+
+.menu__info{
+    padding-left: 35px;
+    padding-right: 33.09px;
+}
+
+.title{
+    margin-bottom: 35px;
+    padding-left: 147px;
+    padding-top: 87px;
+}
+
+.img{
+    background-color: orange;
+    padding: 8px 7.56px;
+    border-radius: 100px;
+    cursor: pointer;
+}
+
+.menu__desc{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 19px;
+    padding-bottom: 10px;
+}
+
+.menu__imge{
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 15px;
+}
+
+.logo__title{
+    display: flex;
+    gap: 213px;
+    padding-left: 160px;
+    margin-top: 60px;
+    background-color: orange;
+}
+
+.logo__hr{
+    width: 820px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 87px;
+}
+
+.logo__info{
+    font-family: "Red Hat Display", sans-serif;;
+}
+
+
+.logo__img{
+    color: black;
+}
+
+.logo__worck{
+    padding-top: 30px;
+}
+
+.logo_title{
+    margin-top: 20px;
+}
+
+.wep{
+    display: flex;
+    gap: 10px;
+    padding-top: 20px;
+
+}
+
+.world{
+    padding-top: 84px;
+    padding-bottom: 80px;
+}
+
+.logo__img{
+    padding-top: 60px;
+}
